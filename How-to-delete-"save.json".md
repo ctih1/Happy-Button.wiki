@@ -10,4 +10,3 @@
 ![image](https://user-images.githubusercontent.com/78687256/232200618-40dd03c6-9a4f-4417-addb-0f0e15bad8f2.png)
 ![image](https://user-images.githubusercontent.com/78687256/232200628-3949404d-963d-4a4b-a6bf-ec7f6a38901c.png)
 ![image](https://user-images.githubusercontent.com/78687256/232200674-027838e3-a960-4b8d-a996-0b2a588125a0.png)
-<h3>Press "delete"</h3>
